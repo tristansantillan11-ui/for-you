@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para sa'yo... 🌸</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Quicksand:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bgMusic" src="https://assets.mixkit.co/music/preview/mixkit-beautiful-dream-493.mp3" loop prefetch></audio>
+
+    <div id="introScreen">
+        <div class="envelope" id="envelopeBtn">💌</div>
+        <p class="intro-text">You have a private message from Tristan</p>
+    </div>
+
+    <div class="container" id="mainCard">
+        <div id="confessionState">
+            <h2 class="romantic-header">Hi Kaye... 👉👈</h2>
+            
+            <div id="storyContainer">
+                <div id="karaokeBox" class="story-page active"></div>
+            </div>
+
+            <div class="story-controls">
+                <button id="nextStoryBtn">Read Next Line... 👇</button>
+            </div>
+
+            <div id="finalQuestion" style="display: none;">
+                <h3 class="proposal-title">Will you be my girlfriend? 🥺</h3>
+                <div class="btn-container" id="interactiveBtnBounds">
+                    <button id="yesBtn" class="glow-btn">Yes! 💖</button>
+                    <button id="noBtn">No 😢</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="successState" class="celebration">
+            <h1 class="romantic-header big">Yay! Best decision ever! 🥰</h1>
+            <p class="celebration-subtitle">Officially the happiest person right now. Check your inbox right now! ❤️</p>
+            <div class="heart-main">💖</div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
